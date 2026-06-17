@@ -1,0 +1,6 @@
+{
+  "timezone": "Asia/Singapore",
+  "send_hour": 20,
+  "sender": "console",
+  "dedup_ttl_seconds": 129600
+}
